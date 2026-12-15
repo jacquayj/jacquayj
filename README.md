@@ -1,5 +1,6 @@
 ### Hi there, I'm John Jacquay 👋
 
+- ⚙️ Enterprise DevOps
 - 🧠 Deep learning and generative AI pipelines for therapeutic discovery
 - 🚰 Bioinformatics pipelines: genomics and computational chemistry
 - ⚕️ Medical device software & firmware
